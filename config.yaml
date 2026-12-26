@@ -1,0 +1,3 @@
+port: 8080
+db_path: ./aibolit.db
+next_takings_minutes: 60
